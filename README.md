@@ -11,17 +11,19 @@ It enables teams to manage company hardware, software, and accessories from proc
 
 ---
 
-## Core Engineering Features
+## Core Features
 
-* **Stateful Asset Lifecycle Engine:** Enforces deterministic state transitions (`Procurement → Available → Assigned → Maintenance → Decommissioned`) with automated status updates on assignment, return, or disposal.
-* **Transactional Audit Logging:** Records every mutation (actor, timestamp, previous state, new state) inside atomic database operations so asset records and compliance logs never desync.
-* **Fine-Grained RBAC & Session Security:** Implements JWT authentication with refresh token rotation and tiered permissions across **Admins** (full system & lifecycle control), **Managers** (team allocations & approvals), and **Employees** (personal asset visibility & requests).
-* **Indexed Search & Multi-Parameter Filtering:** Supports sub-second querying across asset tags, serial numbers, assignees, status, and categories using compound database indexes and paginated responses.
-* **Event-Driven Email Notifications:** Automatically dispatches assignment receipts, maintenance alerts, and status updates via decoupled service hooks.
-* **Operational Analytics Dashboard:** Aggregates real-time metrics on asset utilization rates, lifecycle stage distribution, and department-level allocation trends.
+* **JWT Authentication & Session Handling:** Secures user sessions using JWT access and refresh tokens.
+* **Role-Based Access Control (RBAC):** Enforces distinct permissions and views across **Admins**, **Managers**, and **Employees**.
+* **Full Asset Lifecycle Management:** Tracks assets from `Procurement` → `Assignment` → `Maintenance` → `Decommission`, automatically updating asset statuses upon assignment, return, or disposal.
+* **Activity & History Logging:** Records user and asset actions with timestamps for audit readiness and traceability.
+* **Dynamic Search & Filtering:** Supports real-time filtering and searching across assets and users.
+* **Analytics Dashboard:** Visualizes asset utilization metrics and category trends.
+* **Automated Email Notifications:** Dispatches email alerts triggered by asset assignments, status updates, and key actions.
+* **Centralized Error Handling & API Layer:** Standardizes API responses, exception fallbacks, and environment-based URL configuration.
+* **Responsive UI:** Built for desktop and tablet operations.[cite: 1]
 
 ---
-
 ## 🖥️ Tech Stack
 
 ### 🧱 Frontend
