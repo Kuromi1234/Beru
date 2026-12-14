@@ -11,22 +11,14 @@ It enables teams to manage company hardware, software, and accessories from proc
 
 ---
 
-## ✨ Key Industry Features
+## Core Engineering Features
 
-- 🔐 **JWT-based Authentication** – Secure user sessions with refresh tokens  
-- 🧩 **Role-Based Access Control (RBAC)** – Fine-grained control for Admins, Managers & Employees  
-- 🧾 **Full Asset Lifecycle Management** – Procurement → Assignment → Maintenance → Decommission  
-- 🕒 **Complete Activity & History Logging** – Every action is tracked for audit readiness  
-- 🧠 **Smart Asset Status System** – Auto-updates status on assignment, return, or disposal  
-- 🧰 **Dynamic Filters & Search** – Quickly find assets or users with instant response  
-- 📊 **Analytics Dashboard** – Real-time insights on asset utilization and category trends  
-- 📨 **Automated Email Notifications** – Triggered for assignments, status updates & actions  
-- ⚙️ **Modular Microservice-Ready Backend** – Clean controller-service-model separation  
-- 📱 **Responsive Modern UI** – Built for both desktop and tablet operations  
-- 🌐 **Centralized API Utility** – Manage base URLs & environment variables from one file  
-- 🛠️ **Secure .env Configuration** – Environment-specific variables and backend URL handling  
-- 🧾 **Error Logging & Exception Handling** – Graceful fallbacks and consistent API responses  
-- 🧩 **Scalable Folder Architecture** – Ready for enterprise or SaaS deployment  
+* **Stateful Asset Lifecycle Engine:** Enforces deterministic state transitions (`Procurement → Available → Assigned → Maintenance → Decommissioned`) with automated status updates on assignment, return, or disposal.
+* **Transactional Audit Logging:** Records every mutation (actor, timestamp, previous state, new state) inside atomic database operations so asset records and compliance logs never desync.
+* **Fine-Grained RBAC & Session Security:** Implements JWT authentication with refresh token rotation and tiered permissions across **Admins** (full system & lifecycle control), **Managers** (team allocations & approvals), and **Employees** (personal asset visibility & requests).
+* **Indexed Search & Multi-Parameter Filtering:** Supports sub-second querying across asset tags, serial numbers, assignees, status, and categories using compound database indexes and paginated responses.
+* **Event-Driven Email Notifications:** Automatically dispatches assignment receipts, maintenance alerts, and status updates via decoupled service hooks.
+* **Operational Analytics Dashboard:** Aggregates real-time metrics on asset utilization rates, lifecycle stage distribution, and department-level allocation trends.
 
 ---
 
